@@ -1,4 +1,4 @@
-# How to generate a token for gtk-gist-manager
+# How to generate a token for Code Snippets (gtk-gist-manager)
 
 1. Go to https://github.com/settings/tokens
 2. Click on generate new token 
