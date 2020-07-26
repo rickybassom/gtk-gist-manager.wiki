@@ -10,4 +10,4 @@ The purpose of the token is to allow Code Snippets to read, view and edit your g
 
 ***
 
-_Please note that Code Snippets (gtk-gist-manager) is not responsible for any unwanted loss in data._
+_Please note that Code Snippets (gtk-gist-manager) is not responsible for any unwanted loss in data. But please open an issue [here](https://github.com/rickybassom/gtk-gist-manager/issues) if you find one._
