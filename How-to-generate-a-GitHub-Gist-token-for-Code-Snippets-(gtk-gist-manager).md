@@ -6,3 +6,8 @@ The purpose of the token is to allow Code Snippets to read, view and edit your g
 3. Check repo > **public_repo** and **gist**
 4. Copy and paste given token in to Code Snippets
 5. The next time you login to Code Snippets the token should be saved
+
+
+***
+
+_Please note that Code Snippets (gtk-gist-manager) is not responsible for any unwanted loss in data._
